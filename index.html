@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en" manifest="cache.appcache">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#071522" />
+    <title>محمد خالد للشروحات صيانه تهكير 07714434273</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="update-badge" id="update-badge" role="status" hidden><span aria-hidden="true">↻</span> <span id="update-badge-text">NEW UPDATE</span></div>
+    <main class="page">
+      <header class="intro">
+        <div class="brand-row">
+          <img class="project-logo" src="project-logo.png" alt="ElNino" />
+          <div class="brand-copy">
+            <h1>ElNino</h1>
+            <p class="creators">by <strong>BreadJS</strong>, <strong>Ascend</strong> &amp; <strong>GK1899</strong></p>
+            <p class="fw-detect" id="fw-detect" aria-live="polite" hidden>Detecting firmware…</p>
+          </div>
+        </div>
+        <div class="credits-area">
+          <div class="credits" aria-label="Credits">
+            <p><strong>SSN (Jaden Miller)</strong> — Gave us userland R/W</p>
+            <p><strong>TFujiwara</strong> — Gave NaN subscription for GLM 5.3</p>
+            <p><strong>discodrew</strong> — For using Claude subscription</p>
+          </div>
+          <aside class="community-thanks" aria-label="Community thanks">
+            <strong>UnknownLabs community</strong>
+            <span>Thanks for the ride and the fun calls.</span>
+          </aside>
+        </div>
+      </header>
+
+      <section class="cache-panel" aria-label="Page cache and activation">
+        <div class="cache-main">
+          <div class="cache-icon" aria-hidden="true">⇩</div>
+          <div class="cache-info">
+            <div class="cache-heading">
+              <h2 id="cache-title">Preparing page cache</h2>
+              <span id="cache-version" class="cache-version">Checking…</span>
+            </div>
+            <div class="cache-progress-row">
+              <div class="cache-track" id="cache-progress" role="progressbar" aria-label="Cache completion" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span id="cache-fill"></span></div>
+              <strong id="cache-percent">0%</strong>
+            </div>
+            <p class="cache-detail" id="cache-detail" aria-live="polite">Please wait while the local page files are prepared.</p>
+          </div>
+        </div>
+        <div class="cache-actions">
+          <button type="button" id="retry-cache" class="cache-retry" hidden>Retry cache</button>
+          <button type="button" id="activate-page" class="activate-page" disabled><span aria-hidden="true">▶</span> Activate Page</button>
+        </div>
+      </section>
+
+      <section class="console" aria-label="Jailbreak logs">
+        <div class="console-header">
+          <div class="console-heading">
+            <span class="console-icon" aria-hidden="true">&gt;_</span>
+            <h2>Logs</h2>
+          </div>
+          <span class="console-status"><span class="status-dot" id="status-dot"></span><span id="status-text">Waiting for activation</span></span>
+        </div>
+        <div class="log-output" id="log-output" role="log" aria-live="polite" aria-relevant="additions">
+          <pre id="console"></pre><p class="empty-state" id="logs-placeholder">Logs will start only after you activate the page.</p>
+        </div>
+        <div class="console-footer"><span>CONSOLE OUTPUT</span><span id="log-count">native bootstrap</span></div>
+      </section>
+
+      <p id="success-banner" class="success-banner" role="status" hidden></p>
+
+      <p id="restart-banner" class="restart-banner" role="alert" hidden>
+        &#9888; Something failed &mdash; please <strong>restart your PS5</strong> and reload this page to try again.
+      </p>
+    </main>
+
+    <script src="cache-meta.js"></script>
+    <script src="page-cache.js"></script>
+  </body>
+</html>
